@@ -9,15 +9,15 @@ export default function App() {
           <div className="relative max-w-3xl">
             <p className="text-xs font-semibold tracking-[0.24em] text-care-blue">CAREMAP DEMO</p>
             <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-              병원 방문 타임라인을 한눈에 보는 화면
+              김민정 페르소나로 바뀐 병동 길안내 시뮬레이션
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-care-ink/70 sm:text-base">
-              실제 일정 기준으로 검사 간 공백, 대기 장소, 진료, 수납, 귀가 흐름을 정리했습니다.
+              반복 안내와 공간 혼란을 줄이고, 환자와 보호자가 더 빠르게 휴게실과 편의시설을 찾을 수 있도록 구성했습니다.
             </p>
             <div className="mt-6 flex flex-wrap gap-3 text-sm">
-              <span className="rounded-full bg-care-sky/20 px-3 py-1.5 text-care-blue ring-1 ring-care-sky/40">실제 타임라인 반영</span>
-              <span className="rounded-full bg-white px-3 py-1.5 text-care-ink ring-1 ring-care-line">문의 3회 → 0회</span>
-              <span className="rounded-full bg-white px-3 py-1.5 text-care-ink ring-1 ring-care-line">대기 공백 55분 표시</span>
+              <span className="rounded-full bg-care-sky/20 px-3 py-1.5 text-care-blue ring-1 ring-care-sky/40">김민정 기준 반영</span>
+              <span className="rounded-full bg-white px-3 py-1.5 text-care-ink ring-1 ring-care-line">문의 3회에서 0회</span>
+              <span className="rounded-full bg-white px-3 py-1.5 text-care-ink ring-1 ring-care-line">휴게 공간 55분 확보</span>
             </div>
           </div>
         </header>
